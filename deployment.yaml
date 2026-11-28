@@ -1,0 +1,24 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: count-numbers
+
+spec:
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: count-numbers
+
+  template:
+    metadata:
+      labels:
+        app: count-numbers
+
+    spec:
+      containers:
+        - name: count-numbers
+          image: crispuli/count_numbers:1.0
+          imagePullPolicy: Always
