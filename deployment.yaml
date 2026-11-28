@@ -3,22 +3,22 @@ apiVersion: apps/v1
 kind: Deployment
 
 metadata:
-  name: count-numbers
+  name: count_numbers
 
 spec:
   replicas: 3
 
   selector:
     matchLabels:
-      app: count-numbers
+      app: count_numbers
 
   template:
     metadata:
       labels:
-        app: count-numbers
+        app: count_numbers
 
     spec:
       containers:
-        - name: count-numbers
+        - name: count_numbers
           image: crispuli/count_numbers:1.0
           imagePullPolicy: Always
